@@ -17,7 +17,6 @@ import {
 } from "@heroui/react";
 import { Briefcase, Globe } from "@gravity-ui/icons";
 import { createJob } from "../actions/jobs";
-import { redirect } from "next/dist/server/api-utils";
 import { useRouter } from "next/navigation";
 
 export default function PostJobPage({ }) {
